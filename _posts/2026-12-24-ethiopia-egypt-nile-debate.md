@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ethiopia Wants Egypt to Pay $22.5 Billion Over the Nile — Who Is Right?"
-date: 2026-12-24 14:30:00 +0000
+date: 2026-12-24 12:00:00 +0000
 categories: [Geopolitics]
 author: "𝓤𝓷𝓬𝓵𝓮𝓓"
 excerpt: "Ethiopia says Egypt blocked loans and stalled 23+ projects for decades, costing over $22.5 billion. Egypt depends on the Nile for survival. Why are African countries still fighting each other instead of building together?"
